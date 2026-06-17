@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+:root {
+  --gold: #B8956A;
+  --gold-light: #E8D5B8;
+  --cream: #FAF7F2;
+  --beige: #F0EAE0;
+  --dark: #2A1F1C;
+  --mid: #6B5B52;
+  --text: #3D2E28;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Jost', sans-serif;
+  color: var(--text);
+  background: var(--cream);
+  font-weight: 300;
+  font-size: 16px;
+}
